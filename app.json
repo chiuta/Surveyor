@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "surveyor",
   "name": "SURVEYOR — a link surveyor for your website",
-  "version": "2.4.3",
-  "updated": "2026-11-22",
+  "version": "2.5.0",
+  "updated": "2026-11-29",
   "description": "Link checker for websites in a single HTML file. Crawls same-origin pages, checks links and images, exports a report. Sends requests from your browser to every site it checks.",
   "egress": [
     {
@@ -30,8 +30,8 @@
   "storageKeys": [
     "surveyor-lang"
   ],
-  "sizeBytes": 851963,
-  "sha256": "6ddc86d613e5867760f9df8ad6c625813f64acf28dfa2254a2abdbdefdede332",
+  "sizeBytes": 857223,
+  "sha256": "7a669066b85ba4016f08bbbd2e2997054121d913dbbc8d85f0f673cb8f930597",
   "csp": {
     "present": true,
     "directives": {

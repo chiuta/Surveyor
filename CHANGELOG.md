@@ -2,6 +2,11 @@
 
 Format SemVer (MAJOR.MINOR.PATCH).
 
+## 2.5.0 — 2026-11-29
+
+- „Copiază raportul” grupează linkurile stricate pe priorități cu explicații simple: **critic** (HTTP 404/410, răspuns ferm „nu mai există”), **important** (alte linkuri stricate: timp depășit, eroare de server, inaccesibil; pot fi temporare) și **informativ** (incert: starea ascunsă de CORS, doar numărul). Prioritățile sunt reguli orientative, nu măsurători; nota o spune în raport. Texte noi în 8 limbi (cele neromâne, asistate de AI).
+- Test nou: `tests/priorities.test.mjs`.
+
 ## 2.4.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
@@ -15,7 +20,7 @@ Format SemVer (MAJOR.MINOR.PATCH).
 
 - Nou: butoane de distribuire pe rețele sociale (vertical, pe marginea din stânga; fără scripturi externe, doar linkuri deschise la clic); bara de zoom cu lupă și „potrivire ecran” revine pe marginea din dreapta, centrată pe verticală; corectat afișarea suprapusă la zoom mare (panourile cu înălțimi în vh/vw nu mai ies din ecran).
 
-## 2.4.0 — 2026-11-15
+## 2.5.0 — 2026-11-15
 
 - Nou: accesibilitate pe toate ecranele — butonul „Aa” (mărimea textului, contrast ridicat, fără animații, text lizibil, linkuri subliniate, citire cu voce), săgeata „Înapoi sus” și „Sari la conținut”; fereastra se potrivește mereu ecranului; zoom-ul cu lupă și „potrivire ecran” stau acum pe marginea din stânga (fff-kit 1.6.0).
 
