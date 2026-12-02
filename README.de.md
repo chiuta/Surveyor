@@ -71,7 +71,7 @@ Lade `index.html` herunter und öffne sie im Browser. Die Seite startet ohne Int
 
 ## Lizenz
 
-MIT — siehe Datei `LICENSE`. Angegeben im Kopfbereich der Datei `index.html` und in der Fußzeile der Seite.
+Apache-2.0 — siehe Datei `LICENSE`. Angegeben im Kopfbereich der Datei `index.html` und in der Fußzeile der Seite.
 
 ## Verlauf / Changelog
 

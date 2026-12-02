@@ -88,7 +88,7 @@ Download `index.html` and open it in the browser. The page starts without intern
 
 ## Licence
 
-MIT — see the `LICENSE` file. Declared in the header of the `index.html` file and in the page footer.
+Apache-2.0 — see the `LICENSE` file. Declared in the header of the `index.html` file and in the page footer.
 
 ## History / Changelog
 

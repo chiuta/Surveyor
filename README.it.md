@@ -71,7 +71,7 @@ Scarica `index.html` e aprilo nel browser. La pagina si avvia senza internet, ma
 
 ## Licenza
 
-MIT — vedi il file `LICENSE`. Dichiarata nell'intestazione del file `index.html` e nel piè di pagina.
+Apache-2.0 — vedi il file `LICENSE`. Dichiarata nell'intestazione del file `index.html` e nel piè di pagina.
 
 ## Cronologia / Changelog
 

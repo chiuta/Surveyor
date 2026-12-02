@@ -71,7 +71,7 @@ Descarregue `index.html` e abra-o no navegador. A página arranca sem internet, 
 
 ## Licença
 
-MIT — ver o ficheiro `LICENSE`. Declarada no cabeçalho do ficheiro `index.html` e no rodapé da página.
+Apache-2.0 — ver o ficheiro `LICENSE`. Declarada no cabeçalho do ficheiro `index.html` e no rodapé da página.
 
 ## Histórico / Changelog
 

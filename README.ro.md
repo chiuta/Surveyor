@@ -88,7 +88,7 @@ Descarcă `index.html` și deschide-l în browser. Pagina pornește fără inter
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`. Declarată în antetul fișierului `index.html` și în subsolul paginii.
+Apache-2.0 — vezi fișierul `LICENSE`. Declarată în antetul fișierului `index.html` și în subsolul paginii.
 
 ## Istoric / Changelog
 
@@ -132,4 +132,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf
 
 ## Rezumat
 
-Surveyor este un verificator de linkuri într-un singur fișier (interfață în engleză): citește o pagină, urmează linkurile din aceeași origine și verifică linkurile și imaginile, cu Stop, o limită de politețe (4 verificări în paralel, pauze de 250 ms, 3000 de URL-uri) și rapoarte CSV/text (injecția de formule CSV neutralizată). Nu stochează nimic și nu are analitice, dar nu este doar local: browserul tău trimite cereri HEAD/GET către fiecare site verificat, inclusiv cele externe (IP vizibil, fără Referer). Din cauza CORS, linkurile externe pot fi doar „incerte” sau „inaccesibile”; un 404 pe alt site nu este detectat. Nu citește robots.txt: verifică doar site-uri pe care le deții sau pentru care ai permisiunea de a le testa. Licență MIT.
+Surveyor este un verificator de linkuri într-un singur fișier (interfață în engleză): citește o pagină, urmează linkurile din aceeași origine și verifică linkurile și imaginile, cu Stop, o limită de politețe (4 verificări în paralel, pauze de 250 ms, 3000 de URL-uri) și rapoarte CSV/text (injecția de formule CSV neutralizată). Nu stochează nimic și nu are analitice, dar nu este doar local: browserul tău trimite cereri HEAD/GET către fiecare site verificat, inclusiv cele externe (IP vizibil, fără Referer). Din cauza CORS, linkurile externe pot fi doar „incerte” sau „inaccesibile”; un 404 pe alt site nu este detectat. Nu citește robots.txt: verifică doar site-uri pe care le deții sau pentru care ai permisiunea de a le testa. Licență Apache-2.0.

@@ -71,7 +71,7 @@ Téléchargez `index.html` et ouvrez-le dans le navigateur. La page démarre san
 
 ## Licence
 
-MIT — voir le fichier `LICENSE`. Déclarée dans l'en-tête du fichier `index.html` et dans le pied de page.
+Apache-2.0 — voir le fichier `LICENSE`. Déclarée dans l'en-tête du fichier `index.html` et dans le pied de page.
 
 ## Historique / Changelog
 

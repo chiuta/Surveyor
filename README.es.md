@@ -71,7 +71,7 @@ Descarga `index.html` y ábrelo en el navegador. La página arranca sin internet
 
 ## Licencia
 
-MIT — véase el archivo `LICENSE`. Declarada en la cabecera del archivo `index.html` y en el pie de la página.
+Apache-2.0 — véase el archivo `LICENSE`. Declarada en la cabecera del archivo `index.html` y en el pie de la página.
 
 ## Historial / Changelog
 
