@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
+<!-- p0-notice -->
+> **Korlát:** A böngésző nem tudja kiolvasni más oldalak hivatkozásainak állapotát (CORS), ezért a külső hivatkozások jellemzően „Bizonytalan” eredményt adnak; csak az azonos eredetű oldalak ellenőrzése megbízható. Külső hivatkozások valódi ellenőrzéséhez használja a kísérő szkriptet (companion/surveyor-companion.mjs, Node.js 24 vagy újabb) vagy egy natív ellenőrzőt, például a VERIGA-t.
+
 **Verzió:** 2.4.5 · **Utolsó frissítés:** 2026-12-13
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**

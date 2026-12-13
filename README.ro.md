@@ -2,6 +2,9 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limită:** Un browser nu poate citi starea linkurilor de pe alte site-uri (CORS), așa că linkurile externe ies de obicei „Incert"; doar paginile de pe aceeași origine sunt verificate fiabil. Pentru rezultate reale la linkuri externe folosește scriptul însoțitor (companion/surveyor-companion.mjs, Node.js 24 sau mai nou) sau un verificator nativ precum VERIGA.
+
 **Versiune:** 2.4.5 · **Ultima actualizare:** 2026-12-13
 
 **Stare:** stabil. **Offline:** nu — verificarea linkurilor cere internet și contactează gazdele din browserul tău (vezi „Confidențialitate și rețea”); interfața, exporturile și scriptul însoțitor funcționează fără vreun server al nostru.
@@ -49,7 +52,7 @@ Verificate în cod și într-un browser headless (Chromium/Playwright) pe un sit
 
 ## Însoțitor pentru linkurile externe (2.1.0)
 
-Browserul nu poate citi starea linkurilor externe (CORS), de aceea Surveyor le marchează **Incert**. Butonul **Exportă linkuri externe (.txt)** scrie acele adrese, câte una pe linie; scriptul opțional [`companion/surveyor-companion.mjs`](companion/surveyor-companion.mjs) (Node 18+, **fără dependențe**, fără telemetrie, Apache-2.0) le verifică apoi de pe calculatorul tău, unde CORS nu se aplică:
+Browserul nu poate citi starea linkurilor externe (CORS), de aceea Surveyor le marchează **Incert**. Butonul **Exportă linkuri externe (.txt)** scrie acele adrese, câte una pe linie; scriptul opțional [`companion/surveyor-companion.mjs`](companion/surveyor-companion.mjs) (Node 24+, **fără dependențe**, fără telemetrie, Apache-2.0) le verifică apoi de pe calculatorul tău, unde CORS nu se aplică:
 
 ```
 node companion/surveyor-companion.mjs surveyor-external-links-2026-10-27.txt --only-problems

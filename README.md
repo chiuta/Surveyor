@@ -2,6 +2,9 @@
 
 **English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limit:** A browser cannot read the status of links on other sites (CORS), so external links usually come out as "Uncertain"; only same-origin pages are checked reliably. For real results on external links use the companion script (companion/surveyor-companion.mjs, Node.js 24 or newer) or a native link checker such as VERIGA.
+
 **Version:** 2.4.5 · **Last updated:** 2026-12-13
 
 **Status:** stable. **Offline:** no — checking links needs internet and contacts the hosts from your browser (see “Privacy and network”); the UI, exports and the companion script work without any server of ours.
@@ -49,7 +52,7 @@ Verified in the code and in a headless browser (Chromium/Playwright) on a local 
 
 ## Companion for external links (2.1.0)
 
-The browser cannot read the status of external links (CORS), so Surveyor marks them **Uncertain**. The button **Export external links (.txt)** writes those addresses one per line; the optional script [`companion/surveyor-companion.mjs`](companion/surveyor-companion.mjs) (Node 18+, **no dependencies**, no telemetry, Apache-2.0) then checks them from your machine, where CORS does not apply:
+The browser cannot read the status of external links (CORS), so Surveyor marks them **Uncertain**. The button **Export external links (.txt)** writes those addresses one per line; the optional script [`companion/surveyor-companion.mjs`](companion/surveyor-companion.mjs) (Node 24+, **no dependencies**, no telemetry, Apache-2.0) then checks them from your machine, where CORS does not apply:
 
 ```
 node companion/surveyor-companion.mjs surveyor-external-links-2026-10-27.txt --only-problems

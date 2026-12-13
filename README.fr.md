@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limite:** Un navigateur ne peut pas lire l'état des liens d'autres sites (CORS) : les liens externes ressortent donc souvent « Incertain » ; seules les pages de même origine sont vérifiées de façon fiable. Pour de vrais résultats sur les liens externes, utilisez le script compagnon (companion/surveyor-companion.mjs, Node.js 24 ou plus récent) ou un vérificateur natif comme VERIGA.
+
 **Version :** 2.4.5 · **Dernière mise à jour :** 2026-12-13
 
 Langues de l'interface : **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**

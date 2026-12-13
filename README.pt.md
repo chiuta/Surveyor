@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limite:** Um navegador não consegue ler o estado das ligações de outros sites (CORS), por isso as ligações externas costumam aparecer como «Incerto»; só as páginas da mesma origem são verificadas de forma fiável. Para resultados reais em ligações externas use o script complementar (companion/surveyor-companion.mjs, Node.js 24 ou superior) ou um verificador nativo como o VERIGA.
+
 **Versão:** 2.4.5 · **Última atualização:** 2026-12-13
 
 Idiomas da interface: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**

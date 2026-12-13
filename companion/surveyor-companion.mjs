@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Surveyor Companion — verifică de pe server (Node 18+) linkurile EXTERNE pe care Surveyor, rulând în browser, nu le poate confirma (CORS).
+// Surveyor Companion — verifică de pe server (Node 24+) linkurile EXTERNE pe care Surveyor, rulând în browser, nu le poate confirma (CORS).
 // Fără dependențe, fără rețea în afara adreselor din fișierul tău, fără telemetrie. Licență Apache-2.0.
 //   node surveyor-companion.mjs links.txt                 (un URL pe linie; liniile care încep cu # sunt ignorate)
 //   node surveyor-companion.mjs surveyor-report.csv       (CSV exportat din Surveyor: coloana „URL”)
