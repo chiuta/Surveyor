@@ -7975,7 +7975,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta property="og:title" content="SURVEYOR — a link surveyor for your website">
 <meta property="og:description" content="Single-file link checker. No telemetry; requests go from your browser to the sites you check.">
 <meta property="og:type" content="website">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-4Qg4h1W6fRfyUkGps9RdmcnrU/OqAmjD9KFrIGB5khw=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-vMEeuh8M8Aa0McVM2lucnmN3u8t+JcJj2Ni7YXtpgKw=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-KUbP8JYhLrDoy3fQo2VPIsybOrAHyMlu9bUJyLkCFsA=' 'sha256-05RijgKxX9tdPE9gantc5Z0HaqR39RPVv8OY4rNpvTQ=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-XvKzg65K3XN6ZHocw5fH2kA5u+ZA2Mi0+SBoqCOxW7g=' 'sha256-u7BDmuPvtDOj7JD0Je4r01inIL6UQAFHvVPyE7Mhp4M=' 'sha256-PUoWFfV06yaAneUAAo0eVR7bHCgG5khEYSrNl80Ei9c=' 'sha256-1y8KrL+9v+oZqum6o0m52HnAFgRj2tfis2RR5mTfuEI='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https: http:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-4Qg4h1W6fRfyUkGps9RdmcnrU/OqAmjD9KFrIGB5khw=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-vMEeuh8M8Aa0McVM2lucnmN3u8t+JcJj2Ni7YXtpgKw=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-KUbP8JYhLrDoy3fQo2VPIsybOrAHyMlu9bUJyLkCFsA=' 'sha256-05RijgKxX9tdPE9gantc5Z0HaqR39RPVv8OY4rNpvTQ=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-lMZASxSWd2sDMYvOFqBG8wF82jfQ09/SkhYR35gpUSI=' 'sha256-u7BDmuPvtDOj7JD0Je4r01inIL6UQAFHvVPyE7Mhp4M=' 'sha256-PUoWFfV06yaAneUAAo0eVR7bHCgG5khEYSrNl80Ei9c=' 'sha256-1y8KrL+9v+oZqum6o0m52HnAFgRj2tfis2RR5mTfuEI='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https: http:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="theme-color" content="#0f1620" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
 <meta name="mobile-web-app-capable" content="yes">
@@ -8398,7 +8398,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
       <p data-i18n-html="about7"><strong>Etiquette.</strong> Only survey sites you own or are allowed to test. Surveyor checks at most four links at once with short pauses and caps each run (pages, depth and total routes), but it does not read <code>robots.txt</code> and it does not rate-limit per host beyond that. Stop the run if a server struggles.</p>
     </details>
 
-    <footer class="foot"><span data-i18n="footer">Surveyor · single file, no dependencies, no analytics or cookies · MIT License · </span><span id="app-version">v 2.4.5 · 2026-12-13</span></footer>
+    <footer class="foot"><span data-i18n="footer">Surveyor · single file, no dependencies, no analytics or cookies · Apache-2.0 License · </span><span id="app-version">v 2.4.5 · 2026-12-13</span></footer>
   </main>
 
   <div class="toast-container" id="toastContainer" aria-live="polite"></div>
@@ -8462,7 +8462,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "about5": "Each result also lists which page(s) reference it, since that's what you actually need to go fix.",
     "about6": "<strong>Privacy.</strong> Surveyor has no server, no analytics, no cookies and saves nothing between visits. But it is not \"local only\": to check a link, your browser sends a HEAD request (sometimes GET) to that link's site, including external sites, which can see your IP address and normal browser headers. Cookies are not sent to third parties and the Referer is suppressed; requests to the surveyed site may carry an <code>Origin</code> header naming the page that hosts Surveyor. Reports (copy/CSV) are produced in your browser and go nowhere unless you save or paste them.",
     "about7": "<strong>Etiquette.</strong> Only survey sites you own or are allowed to test. Surveyor checks at most four links at once with short pauses and caps each run (pages, depth and total routes), but it does not read <code>robots.txt</code> and it does not rate-limit per host beyond that. Stop the run if a server struggles.",
-    "footer": "Surveyor · single file, no dependencies, no analytics or cookies · MIT License · ",
+    "footer": "Surveyor · single file, no dependencies, no analytics or cookies · Apache-2.0 License · ",
     "stPassable": "Passable",
     "stWashed": "Washed out",
     "stUncertain": "Uncertain",
@@ -8651,7 +8651,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "about5": "Fiecare rezultat indică și pagina (paginile) care îl referă, pentru că tocmai acolo trebuie să repari.",
     "about6": "<strong>Confidențialitate.</strong> Surveyor nu are server, analitice sau cookie-uri și nu salvează nimic între vizite. Dar nu este „doar local”: ca să verifice un link, browserul tău trimite o cerere HEAD (uneori GET) către site-ul acelui link, inclusiv către site-uri externe, care îți pot vedea adresa IP și antetele obișnuite ale browserului. Cookie-urile nu sunt trimise către terți, iar Referer este suprimat; cererile către site-ul verificat pot purta un antet <code>Origin</code> care numește pagina ce găzduiește Surveyor. Rapoartele (copiere/CSV) sunt produse în browserul tău și nu merg nicăieri, decât dacă le salvezi sau le lipești tu.",
     "about7": "<strong>Bune maniere.</strong> Verifică doar site-uri ale tale sau pe care ai voie să le testezi. Surveyor verifică cel mult patru linkuri simultan, cu pauze scurte, și plafonează fiecare rulare (pagini, adâncime și total trasee), dar nu citește <code>robots.txt</code> și nu limitează rata per gazdă dincolo de asta. Oprește rularea dacă un server se chinuie.",
-    "footer": "Surveyor · un singur fișier, fără dependențe, fără analitice sau cookie-uri · Licență MIT · ",
+    "footer": "Surveyor · un singur fișier, fără dependențe, fără analitice sau cookie-uri · Licență Apache-2.0 · ",
     "stPassable": "Accesibil",
     "stWashed": "Surpat",
     "stUncertain": "Incert",
@@ -9218,7 +9218,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "about5": "Cada resultado indica además qué página(s) lo referencian, porque es ahí donde tienes que arreglarlo.",
     "about6": "<strong>Privacidad.</strong> Surveyor no tiene servidor, analítica ni cookies y no guarda nada entre visitas. Pero no es «solo local»: para comprobar un enlace, tu navegador envía una solicitud HEAD (a veces GET) al sitio de ese enlace, incluidos los sitios externos, que pueden ver tu dirección IP y las cabeceras normales del navegador. Las cookies no se envían a terceros y el Referer se suprime; las solicitudes al sitio analizado pueden llevar una cabecera <code>Origin</code> con el nombre de la página que aloja Surveyor. Los informes (copia/CSV) se generan en tu navegador y no van a ninguna parte a menos que los guardes o los pegues.",
     "about7": "<strong>Buenas maneras.</strong> Analiza solo sitios que sean tuyos o que tengas permiso para probar. Surveyor comprueba como máximo cuatro enlaces a la vez con pausas breves y limita cada ejecución (páginas, profundidad y total de rutas), pero no lee <code>robots.txt</code> ni limita la frecuencia por host más allá de eso. Detén la ejecución si un servidor tiene dificultades.",
-    "footer": "Surveyor · un solo archivo, sin dependencias, sin analítica ni cookies · Licencia MIT · ",
+    "footer": "Surveyor · un solo archivo, sin dependencias, sin analítica ni cookies · Licencia Apache-2.0 · ",
     "stPassable": "Transitable",
     "stWashed": "Cortado",
     "stUncertain": "Incierto",
@@ -9407,7 +9407,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "about5": "Cada resultado indica também que página(s) o referenciam, porque é aí que tem de corrigir.",
     "about6": "<strong>Privacidade.</strong> O Surveyor não tem servidor, análises nem cookies e não guarda nada entre visitas. Mas não é «apenas local»: para verificar uma ligação, o seu navegador envia um pedido HEAD (por vezes GET) ao site dessa ligação, incluindo sites externos, que podem ver o seu endereço IP e os cabeçalhos normais do navegador. Os cookies não são enviados a terceiros e o Referer é suprimido; os pedidos ao site analisado podem levar um cabeçalho <code>Origin</code> com o nome da página que aloja o Surveyor. Os relatórios (cópia/CSV) são gerados no seu navegador e não vão para lado nenhum, a menos que os guarde ou cole.",
     "about7": "<strong>Boas maneiras.</strong> Analise apenas sites seus ou que tenha autorização para testar. O Surveyor verifica no máximo quatro ligações em simultâneo, com pausas curtas, e limita cada execução (páginas, profundidade e total de rotas), mas não lê o <code>robots.txt</code> nem limita a taxa por anfitrião para além disso. Pare a execução se um servidor estiver com dificuldades.",
-    "footer": "Surveyor · um único ficheiro, sem dependências, sem análises nem cookies · Licença MIT · ",
+    "footer": "Surveyor · um único ficheiro, sem dependências, sem análises nem cookies · Licença Apache-2.0 · ",
     "stPassable": "Transitável",
     "stWashed": "Cortado",
     "stUncertain": "Incerto",

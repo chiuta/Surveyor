@@ -49,7 +49,7 @@ Verified in the code and in a headless browser (Chromium/Playwright) on a local 
 
 ## Companion for external links (2.1.0)
 
-The browser cannot read the status of external links (CORS), so Surveyor marks them **Uncertain**. The button **Export external links (.txt)** writes those addresses one per line; the optional script [`companion/surveyor-companion.mjs`](companion/surveyor-companion.mjs) (Node 18+, **no dependencies**, no telemetry, MIT) then checks them from your machine, where CORS does not apply:
+The browser cannot read the status of external links (CORS), so Surveyor marks them **Uncertain**. The button **Export external links (.txt)** writes those addresses one per line; the optional script [`companion/surveyor-companion.mjs`](companion/surveyor-companion.mjs) (Node 18+, **no dependencies**, no telemetry, Apache-2.0) then checks them from your machine, where CORS does not apply:
 
 ```
 node companion/surveyor-companion.mjs surveyor-external-links-2026-10-27.txt --only-problems

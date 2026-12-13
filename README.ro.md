@@ -49,7 +49,7 @@ Verificate în cod și într-un browser headless (Chromium/Playwright) pe un sit
 
 ## Însoțitor pentru linkurile externe (2.1.0)
 
-Browserul nu poate citi starea linkurilor externe (CORS), de aceea Surveyor le marchează **Incert**. Butonul **Exportă linkuri externe (.txt)** scrie acele adrese, câte una pe linie; scriptul opțional [`companion/surveyor-companion.mjs`](companion/surveyor-companion.mjs) (Node 18+, **fără dependențe**, fără telemetrie, MIT) le verifică apoi de pe calculatorul tău, unde CORS nu se aplică:
+Browserul nu poate citi starea linkurilor externe (CORS), de aceea Surveyor le marchează **Incert**. Butonul **Exportă linkuri externe (.txt)** scrie acele adrese, câte una pe linie; scriptul opțional [`companion/surveyor-companion.mjs`](companion/surveyor-companion.mjs) (Node 18+, **fără dependențe**, fără telemetrie, Apache-2.0) le verifică apoi de pe calculatorul tău, unde CORS nu se aplică:
 
 ```
 node companion/surveyor-companion.mjs surveyor-external-links-2026-10-27.txt --only-problems
