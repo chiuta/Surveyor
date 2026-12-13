@@ -2,6 +2,10 @@
 
 Format SemVer (MAJOR.MINOR.PATCH).
 
+## Nepublicat
+
+- Adresa introdusă fără schemă («exemplu.ro», «www.exemplu.ro/pagina», «localhost:8080») primește automat `https://` în loc să fie respinsă; schemele explicite (`javascript:`, `mailto:`, `ftp://`) rămân respinse. Test: `tests/url-coerce.test.mjs`
+
 ## 2.4.5 — 2026-12-13
 
 - Reparat: aplicația nu mai pornea. După modificarea textului de licență din scriptul principal, hash-ul lui SHA-256 nu mai fusese recalculat în Content-Security-Policy, așa că browserul bloca tot scriptul aplicației. Hash-ul a fost recalculat (`fixcsp`); verificat în Chrome headless: fără încălcări CSP, fără erori în consolă.
