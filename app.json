@@ -30,8 +30,8 @@
   "storageKeys": [
     "surveyor-lang"
   ],
-  "sizeBytes": 908995,
-  "sha256": "973d234b58108546fd8bf45a2cbe90b8d2f36338bf1b601d30adebff862fb8ff",
+  "sizeBytes": 910610,
+  "sha256": "4184121fdb8b2554ba4948a71de6fba7c4b894133362fa20f4da388ef3c03698",
   "csp": {
     "present": true,
     "directives": {
