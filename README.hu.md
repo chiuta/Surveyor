@@ -1,6 +1,6 @@
 # Surveyor
 
-[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
+[English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar** · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 <!-- p0-notice -->
 > **Korlát:** A böngésző nem tudja kiolvasni más oldalak hivatkozásainak állapotát (CORS), ezért a külső hivatkozások jellemzően „Bizonytalan” eredményt adnak; csak az azonos eredetű oldalak ellenőrzése megbízható. Külső hivatkozások valódi ellenőrzéséhez használja a kísérő szkriptet (companion/surveyor-companion.mjs, Node.js 24 vagy újabb) vagy egy natív ellenőrzőt, például a VERIGA-t.
