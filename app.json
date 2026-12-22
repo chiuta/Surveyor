@@ -30,13 +30,13 @@
   "storageKeys": [
     "surveyor-lang"
   ],
-  "sizeBytes": 910610,
-  "sha256": "4184121fdb8b2554ba4948a71de6fba7c4b894133362fa20f4da388ef3c03698",
+  "sizeBytes": 913048,
+  "sha256": "a3712b470fc096738ea64632bc770ea5e6e2a13d61d1e4fea30b0e6e9b61b29f",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×11",
+      "script-src": "sha256×12",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "connect-src": "https: http:",
