@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Limită:** Un browser nu poate citi starea linkurilor de pe alte site-uri (CORS), așa că linkurile externe ies de obicei „Incert"; doar paginile de pe aceeași origine sunt verificate fiabil. Pentru rezultate reale la linkuri externe folosește scriptul însoțitor (companion/surveyor-companion.mjs, Node.js 24 sau mai nou) sau un verificator nativ precum VERIGA.
 
-**Versiune:** 2.4.5 · **Ultima actualizare:** 2026-12-13
+**Versiune:** 2.5.0 · **Ultima actualizare:** 2026-12-26
 
 **Stare:** stabil. **Offline:** nu — verificarea linkurilor cere internet și contactează gazdele din browserul tău (vezi „Confidențialitate și rețea”); interfața, exporturile și scriptul însoțitor funcționează fără vreun server al nostru.
 

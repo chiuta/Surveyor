@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Limit:** A browser cannot read the status of links on other sites (CORS), so external links usually come out as "Uncertain"; only same-origin pages are checked reliably. For real results on external links use the companion script (companion/surveyor-companion.mjs, Node.js 24 or newer) or a native link checker such as VERIGA.
 
-**Version:** 2.4.5 · **Last updated:** 2026-12-13
+**Version:** 2.5.0 · **Last updated:** 2026-12-26
 
 **Status:** stable. **Offline:** no — checking links needs internet and contacts the hosts from your browser (see “Privacy and network”); the UI, exports and the companion script work without any server of ours.
 

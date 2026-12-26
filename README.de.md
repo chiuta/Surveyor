@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Grenze:** Ein Browser kann den Status von Links auf fremden Seiten nicht lesen (CORS); externe Links erscheinen daher meist als „Unsicher“, nur Seiten derselben Herkunft werden zuverlässig geprüft. Für echte Ergebnisse bei externen Links nutzen Sie das Begleitskript (companion/surveyor-companion.mjs, Node.js 24 oder neuer) oder einen nativen Link-Checker wie VERIGA.
 
-**Version:** 2.4.5 · **Zuletzt aktualisiert:** 2026-12-13
+**Version:** 2.5.0 · **Zuletzt aktualisiert:** 2026-12-26
 
 Oberflächensprachen: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 

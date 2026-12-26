@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Límite:** Un navegador no puede leer el estado de los enlaces de otros sitios (CORS), así que los enlaces externos suelen salir como «Incierto»; solo las páginas del mismo origen se comprueban de forma fiable. Para resultados reales en enlaces externos usa el script complementario (companion/surveyor-companion.mjs, Node.js 24 o posterior) o un verificador nativo como VERIGA.
 
-**Versión:** 2.4.5 · **Última actualización:** 2026-12-13
+**Versión:** 2.5.0 · **Última actualización:** 2026-12-26
 
 Idiomas de la interfaz: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
