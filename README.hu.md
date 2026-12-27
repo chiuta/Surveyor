@@ -5,7 +5,7 @@
 <!-- p0-notice -->
 > **Korlát:** A böngésző nem tudja kiolvasni más oldalak hivatkozásainak állapotát (CORS), ezért a külső hivatkozások jellemzően „Bizonytalan” eredményt adnak; csak az azonos eredetű oldalak ellenőrzése megbízható. Külső hivatkozások valódi ellenőrzéséhez használja a kísérő szkriptet (companion/surveyor-companion.mjs, Node.js 24 vagy újabb) vagy egy natív ellenőrzőt, például a VERIGA-t.
 
-**Verzió:** 2.5.1 · **Utolsó frissítés:** 2026-12-27
+**Verzió:** 2.5.2 · **Utolsó frissítés:** 2026-12-27
 
 A felület nyelvei: **Română, English, Français, Italiano, Español, Português (PT), Deutsch, Magyar**
 
