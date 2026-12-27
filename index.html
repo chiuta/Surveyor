@@ -8321,7 +8321,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta property="og:title" content="SURVEYOR — a link surveyor for your website">
 <meta property="og:description" content="Single-file link checker. No telemetry; requests go from your browser to the sites you check.">
 <meta property="og:type" content="website">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-2NeMjs9JZpQV5vypSp7x+Th0eYm2iaYrdV3HlO8RCDE=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-KUbP8JYhLrDoy3fQo2VPIsybOrAHyMlu9bUJyLkCFsA=' 'sha256-05RijgKxX9tdPE9gantc5Z0HaqR39RPVv8OY4rNpvTQ=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-BDkYgQTscqYb3M9KKlPNuUnF3FDfpsOxit37tOn/KY8=' 'sha256-u7BDmuPvtDOj7JD0Je4r01inIL6UQAFHvVPyE7Mhp4M=' 'sha256-PUoWFfV06yaAneUAAo0eVR7bHCgG5khEYSrNl80Ei9c=' 'sha256-1y8KrL+9v+oZqum6o0m52HnAFgRj2tfis2RR5mTfuEI=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https: http:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-2NeMjs9JZpQV5vypSp7x+Th0eYm2iaYrdV3HlO8RCDE=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-KUbP8JYhLrDoy3fQo2VPIsybOrAHyMlu9bUJyLkCFsA=' 'sha256-05RijgKxX9tdPE9gantc5Z0HaqR39RPVv8OY4rNpvTQ=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-/iCVqlMNW87Ynvv7nirB7iGscAyj9IEf6U2Q9YRDVHw=' 'sha256-u7BDmuPvtDOj7JD0Je4r01inIL6UQAFHvVPyE7Mhp4M=' 'sha256-PUoWFfV06yaAneUAAo0eVR7bHCgG5khEYSrNl80Ei9c=' 'sha256-1y8KrL+9v+oZqum6o0m52HnAFgRj2tfis2RR5mTfuEI=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data:; connect-src https: http:; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self'; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="theme-color" content="#0f1620" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
 <meta name="mobile-web-app-capable" content="yes">
@@ -8651,6 +8651,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
           </div>
           <label class="adv-checkbox"><input type="checkbox" id="checkImagesInput" checked> <span data-i18n="checkImages">Check images too</span></label>
           <label class="adv-checkbox"><input type="checkbox" id="sitemapInput"> <span data-i18n="sitemapOpt">Read sitemap.xml (one extra request on the same site) to find orphan pages</span></label>
+          <label class="adv-checkbox"><input type="checkbox" id="useSessionInput"> <span data-i18n="useSession">Use my browser session (sends cookies: pages are read as your signed-in account)</span></label>
           <span class="adv-checkbox" data-i18n="sameOriginNote">Only pages on the same origin are crawled; external links are checked, never crawled.</span>
         </div>
       </div>
@@ -8782,7 +8783,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "pasteAria": "Pasted HTML to check",
     "checkPasteBtn": "Check these links",
     "checking": "Checking…",
-    "ethics": "<strong>Privacy and etiquette.</strong> Checking a link means your browser sends a request to it — including external sites, which see your IP address and normal browser headers (Referer is suppressed). Survey only sites you own or have permission to test. Checks are limited to a few at a time with short pauses, but Surveyor does not read <code>robots.txt</code>. Use the Stop button if a site slows down.",
+    "ethics": "<strong>Privacy and etiquette.</strong> Checking a link means your browser sends a request to it — including external sites, which see your IP address and normal browser headers (Referer is suppressed). Survey only sites you own or have permission to test. Checks are limited to a few at a time with short pauses, but Surveyor does not read <code>robots.txt</code>. Use the Stop button if a site slows down. By default no cookies are sent and links that look like actions (logout, delete) are not requested. With your browser session enabled, requests run as your signed-in account.",
     "cors": "<strong>Why two modes?</strong> Reading a page's actual content across domains is blocked by the browser (CORS) unless that site explicitly allows it — the same restriction every browser enforces on any page's JavaScript. \"Survey a live URL\" works when the site is your own (best: serve this file from the same origin) or allows cross-origin reads; otherwise, use \"Paste page HTML\" — copy the page's source (View Source) and the links are read from that instead of being fetched. Either way, every link found is then requested from your browser to check it.",
     "pagesWalked": "pages walked",
     "routesChartedLine": "routes charted",
@@ -8912,6 +8913,8 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "orphNote": "{n} sitemap URLs read. Orphan candidates are listed there but not linked from any page read.",
     "orphLimited": "The crawl stopped at its page or depth limit, so some of these may be linked from pages that were not read.",
     "sitemapOpt": "Read sitemap.xml (one extra request on the same site) to find orphan pages",
+    "useSession": "Use my browser session (sends cookies: pages are read as your signed-in account)",
+    "rAction": "skipped: action link",
     "hrefH": "hreflang check",
     "hrefNone": "No hreflang annotations on the pages read.",
     "hrefOk": "No hreflang problems in {n} annotated pages.",
@@ -8971,7 +8974,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "pasteAria": "HTML lipit, de verificat",
     "checkPasteBtn": "Verifică aceste linkuri",
     "checking": "Se verifică…",
-    "ethics": "<strong>Confidențialitate și bune maniere.</strong> Verificarea unui link înseamnă că browserul tău îi trimite o cerere — inclusiv site-urilor externe, care îți văd adresa IP și antetele obișnuite ale browserului (Referer este suprimat). Verifică doar site-uri ale tale sau pe care ai permisiunea să le testezi. Verificările sunt limitate la câteva simultan, cu pauze scurte, dar Surveyor nu citește <code>robots.txt</code>. Folosește butonul Oprește dacă un site încetinește.",
+    "ethics": "<strong>Confidențialitate și bune maniere.</strong> Verificarea unui link înseamnă că browserul tău îi trimite o cerere — inclusiv site-urilor externe, care îți văd adresa IP și antetele obișnuite ale browserului (Referer este suprimat). Verifică doar site-uri ale tale sau pe care ai permisiunea să le testezi. Verificările sunt limitate la câteva simultan, cu pauze scurte, dar Surveyor nu citește <code>robots.txt</code>. Folosește butonul Oprește dacă un site încetinește. Implicit nu se trimit cookie-uri, iar linkurile care par acțiuni (deconectare, ștergere) nu sunt accesate. Cu sesiunea activată, cererile rulează cu contul tău autentificat.",
     "cors": "<strong>De ce două moduri?</strong> Citirea conținutului real al unei pagini între domenii este blocată de browser (CORS), dacă site-ul respectiv nu o permite explicit — aceeași restricție pe care orice browser o aplică JavaScript-ului oricărei pagini. „Verifică un URL live” funcționează când site-ul este al tău (cel mai bine: servește acest fișier de pe aceeași origine) sau permite citiri cross-origin; altfel folosește „Lipește HTML-ul paginii” — copiază sursa paginii (Vizualizare sursă) și linkurile se citesc din ea, în loc să fie descărcate. În ambele cazuri, fiecare link găsit este apoi cerut din browserul tău pentru a fi verificat.",
     "pagesWalked": "pagini parcurse",
     "routesChartedLine": "trasee cartate",
@@ -9101,6 +9104,8 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "orphNote": "{n} adrese din sitemap citite. Posibilele orfane sunt în sitemap, dar nu au link dintr-o pagină citită.",
     "orphLimited": "Parcurgerea s-a oprit la limita de pagini sau de adâncime, deci unele pot avea link din pagini necitite.",
     "sitemapOpt": "Citește sitemap.xml (o cerere în plus către același site) ca să găsești pagini orfane",
+    "useSession": "Folosește sesiunea mea din browser (trimite cookie-uri: paginile se citesc cu contul tău autentificat)",
+    "rAction": "omis: link de acțiune",
     "hrefH": "Verificare hreflang",
     "hrefNone": "Nicio adnotare hreflang pe paginile citite.",
     "hrefOk": "Nicio problemă hreflang în {n} pagini adnotate.",
@@ -9160,7 +9165,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "pasteAria": "HTML collé à vérifier",
     "checkPasteBtn": "Vérifier ces liens",
     "checking": "Vérification…",
-    "ethics": "<strong>Confidentialité et savoir-vivre.</strong> Vérifier un lien signifie que votre navigateur lui envoie une requête — y compris aux sites externes, qui voient votre adresse IP et les en-têtes habituels du navigateur (le Referer est supprimé). N’analysez que des sites qui vous appartiennent ou que vous avez le droit de tester. Les vérifications sont limitées à quelques-unes à la fois, avec de courtes pauses, mais Surveyor ne lit pas <code>robots.txt</code>. Utilisez le bouton Arrêter si un site ralentit.",
+    "ethics": "<strong>Confidentialité et savoir-vivre.</strong> Vérifier un lien signifie que votre navigateur lui envoie une requête — y compris aux sites externes, qui voient votre adresse IP et les en-têtes habituels du navigateur (le Referer est supprimé). N’analysez que des sites qui vous appartiennent ou que vous avez le droit de tester. Les vérifications sont limitées à quelques-unes à la fois, avec de courtes pauses, mais Surveyor ne lit pas <code>robots.txt</code>. Utilisez le bouton Arrêter si un site ralentit. Par défaut aucun cookie n’est envoyé et les liens d’action (déconnexion, suppression) ne sont pas sollicités. Avec la session activée, les requêtes s’exécutent avec votre compte.",
     "cors": "<strong>Pourquoi deux modes ?</strong> La lecture du contenu réel d’une page d’un autre domaine est bloquée par le navigateur (CORS), sauf si ce site l’autorise explicitement — la même restriction que tout navigateur impose au JavaScript de n’importe quelle page. « Analyser une URL en ligne » fonctionne quand le site est le vôtre (idéalement, servez ce fichier depuis la même origine) ou autorise les lectures inter-origines ; sinon, utilisez « Coller le HTML d’une page » — copiez le code source de la page (Afficher le code source) et les liens sont lus à partir de celui-ci au lieu d’être téléchargés. Dans les deux cas, chaque lien trouvé est ensuite requêté depuis votre navigateur pour être vérifié.",
     "pagesWalked": "pages parcourues",
     "routesChartedLine": "routes cartographiées",
@@ -9290,6 +9295,8 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "orphNote": "{n} URL du sitemap lues. Les orphelines possibles y figurent mais ne sont liées depuis aucune page lue.",
     "orphLimited": "Le parcours s’est arrêté à sa limite de pages ou de profondeur ; certaines peuvent être liées depuis des pages non lues.",
     "sitemapOpt": "Lire sitemap.xml (une requête de plus sur le même site) pour trouver les pages orphelines",
+    "useSession": "Utiliser ma session du navigateur (envoie les cookies : les pages sont lues avec votre compte connecté)",
+    "rAction": "ignoré : lien d’action",
     "hrefH": "Contrôle hreflang",
     "hrefNone": "Aucune annotation hreflang sur les pages lues.",
     "hrefOk": "Aucun problème hreflang dans {n} pages annotées.",
@@ -9349,7 +9356,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "pasteAria": "HTML incollato da controllare",
     "checkPasteBtn": "Controlla questi link",
     "checking": "Controllo in corso…",
-    "ethics": "<strong>Privacy ed etichetta.</strong> Controllare un link significa che il tuo browser gli invia una richiesta — anche ai siti esterni, che vedono il tuo indirizzo IP e le normali intestazioni del browser (il Referer è soppresso). Scansiona solo siti tuoi o che hai il permesso di testare. I controlli sono limitati a pochi alla volta con brevi pause, ma Surveyor non legge <code>robots.txt</code>. Usa il pulsante Ferma se un sito rallenta.",
+    "ethics": "<strong>Privacy ed etichetta.</strong> Controllare un link significa che il tuo browser gli invia una richiesta — anche ai siti esterni, che vedono il tuo indirizzo IP e le normali intestazioni del browser (il Referer è soppresso). Scansiona solo siti tuoi o che hai il permesso di testare. I controlli sono limitati a pochi alla volta con brevi pause, ma Surveyor non legge <code>robots.txt</code>. Usa il pulsante Ferma se un sito rallenta. Per impostazione predefinita non si inviano cookie e i link di azione (logout, eliminazione) non vengono richiesti. Con la sessione attiva, le richieste usano il tuo account.",
     "cors": "<strong>Perché due modalità?</strong> La lettura del contenuto reale di una pagina tra domini diversi è bloccata dal browser (CORS), a meno che quel sito non lo consenta esplicitamente — la stessa restrizione che ogni browser applica al JavaScript di qualsiasi pagina. «Scansiona un URL online» funziona quando il sito è tuo (meglio: servi questo file dalla stessa origine) o consente letture cross-origin; altrimenti usa «Incolla l’HTML della pagina» — copia il sorgente della pagina (Visualizza sorgente) e i link vengono letti da lì invece di essere scaricati. In entrambi i casi, ogni link trovato viene poi richiesto dal tuo browser per essere controllato.",
     "pagesWalked": "pagine percorse",
     "routesChartedLine": "percorsi tracciati",
@@ -9479,6 +9486,8 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "orphNote": "{n} URL della sitemap letti. Le possibili orfane vi compaiono ma nessuna pagina letta le collega.",
     "orphLimited": "La scansione si è fermata al limite di pagine o profondità, quindi alcune potrebbero essere collegate da pagine non lette.",
     "sitemapOpt": "Leggi sitemap.xml (una richiesta in più sullo stesso sito) per trovare pagine orfane",
+    "useSession": "Usa la mia sessione del browser (invia i cookie: le pagine sono lette con il tuo account)",
+    "rAction": "saltato: link di azione",
     "hrefH": "Verifica hreflang",
     "hrefNone": "Nessuna annotazione hreflang nelle pagine lette.",
     "hrefOk": "Nessun problema hreflang in {n} pagine annotate.",
@@ -9538,7 +9547,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "pasteAria": "HTML pegado que comprobar",
     "checkPasteBtn": "Comprobar estos enlaces",
     "checking": "Comprobando…",
-    "ethics": "<strong>Privacidad y buenas maneras.</strong> Comprobar un enlace significa que tu navegador le envía una solicitud — también a los sitios externos, que ven tu dirección IP y las cabeceras normales del navegador (el Referer se suprime). Analiza solo sitios que sean tuyos o que tengas permiso para probar. Las comprobaciones se limitan a unas pocas a la vez, con pausas breves, pero Surveyor no lee <code>robots.txt</code>. Usa el botón Detener si un sitio se ralentiza.",
+    "ethics": "<strong>Privacidad y buenas maneras.</strong> Comprobar un enlace significa que tu navegador le envía una solicitud — también a los sitios externos, que ven tu dirección IP y las cabeceras normales del navegador (el Referer se suprime). Analiza solo sitios que sean tuyos o que tengas permiso para probar. Las comprobaciones se limitan a unas pocas a la vez, con pausas breves, pero Surveyor no lee <code>robots.txt</code>. Usa el botón Detener si un sitio se ralentiza. Por defecto no se envían cookies y los enlaces de acción (cerrar sesión, borrar) no se solicitan. Con la sesión activada, las peticiones usan tu cuenta.",
     "cors": "<strong>¿Por qué dos modos?</strong> El navegador bloquea (CORS) la lectura del contenido real de una página entre dominios, a menos que ese sitio lo permita expresamente — la misma restricción que todo navegador impone al JavaScript de cualquier página. «Analizar una URL en vivo» funciona cuando el sitio es tuyo (lo mejor: sirve este archivo desde el mismo origen) o permite lecturas entre orígenes; si no, usa «Pegar el HTML de la página» — copia el código fuente de la página (Ver código fuente) y los enlaces se leen de ahí en lugar de descargarse. En ambos casos, cada enlace encontrado se solicita después desde tu navegador para comprobarlo.",
     "pagesWalked": "páginas recorridas",
     "routesChartedLine": "rutas trazadas",
@@ -9668,6 +9677,8 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "orphNote": "{n} URL del sitemap leídas. Las posibles huérfanas figuran allí pero ninguna página leída las enlaza.",
     "orphLimited": "El rastreo se detuvo en su límite de páginas o profundidad, así que algunas podrían estar enlazadas desde páginas no leídas.",
     "sitemapOpt": "Leer sitemap.xml (una petición extra al mismo sitio) para hallar páginas huérfanas",
+    "useSession": "Usar mi sesión del navegador (envía cookies: las páginas se leen con tu cuenta)",
+    "rAction": "omitido: enlace de acción",
     "hrefH": "Comprobación de hreflang",
     "hrefNone": "Ninguna anotación hreflang en las páginas leídas.",
     "hrefOk": "Ningún problema de hreflang en {n} páginas anotadas.",
@@ -9727,7 +9738,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "pasteAria": "HTML colado a verificar",
     "checkPasteBtn": "Verificar estas ligações",
     "checking": "A verificar…",
-    "ethics": "<strong>Privacidade e boas maneiras.</strong> Verificar uma ligação significa que o seu navegador lhe envia um pedido — incluindo a sites externos, que veem o seu endereço IP e os cabeçalhos normais do navegador (o Referer é suprimido). Analise apenas sites seus ou que tenha autorização para testar. As verificações limitam-se a algumas de cada vez, com pausas curtas, mas o Surveyor não lê o <code>robots.txt</code>. Use o botão Parar se um site abrandar.",
+    "ethics": "<strong>Privacidade e boas maneiras.</strong> Verificar uma ligação significa que o seu navegador lhe envia um pedido — incluindo a sites externos, que veem o seu endereço IP e os cabeçalhos normais do navegador (o Referer é suprimido). Analise apenas sites seus ou que tenha autorização para testar. As verificações limitam-se a algumas de cada vez, com pausas curtas, mas o Surveyor não lê o <code>robots.txt</code>. Use o botão Parar se um site abrandar. Por predefinição não são enviados cookies e as ligações de ação (terminar sessão, eliminar) não são pedidas. Com a sessão ativa, os pedidos usam a sua conta.",
     "cors": "<strong>Porquê dois modos?</strong> A leitura do conteúdo real de uma página entre domínios é bloqueada pelo navegador (CORS), a menos que esse site o permita expressamente — a mesma restrição que todos os navegadores impõem ao JavaScript de qualquer página. «Analisar um URL online» funciona quando o site é seu (o ideal: servir este ficheiro a partir da mesma origem) ou permite leituras entre origens; caso contrário, use «Colar o HTML da página» — copie o código-fonte da página (Ver código-fonte) e as ligações são lidas a partir daí em vez de serem descarregadas. Em ambos os casos, cada ligação encontrada é depois pedida a partir do seu navegador para ser verificada.",
     "pagesWalked": "páginas percorridas",
     "routesChartedLine": "rotas traçadas",
@@ -9857,6 +9868,8 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "orphNote": "{n} URL do sitemap lidos. As possíveis órfãs constam lá mas nenhuma página lida as liga.",
     "orphLimited": "O rastreio parou no limite de páginas ou profundidade, por isso algumas podem estar ligadas a partir de páginas não lidas.",
     "sitemapOpt": "Ler sitemap.xml (um pedido extra ao mesmo site) para encontrar páginas órfãs",
+    "useSession": "Usar a minha sessão do navegador (envia cookies: as páginas são lidas com a sua conta)",
+    "rAction": "omitido: ligação de ação",
     "hrefH": "Verificação de hreflang",
     "hrefNone": "Nenhuma anotação hreflang nas páginas lidas.",
     "hrefOk": "Nenhum problema de hreflang em {n} páginas anotadas.",
@@ -9916,7 +9929,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "pasteAria": "Eingefügtes HTML zur Prüfung",
     "checkPasteBtn": "Diese Links prüfen",
     "checking": "Wird geprüft…",
-    "ethics": "<strong>Datenschutz und Etikette.</strong> Einen Link zu prüfen heißt, dass dein Browser eine Anfrage an ihn sendet — auch an externe Seiten, die deine IP-Adresse und die üblichen Browser-Header sehen (der Referer wird unterdrückt). Prüfe nur Seiten, die dir gehören oder die du testen darfst. Die Prüfungen sind auf wenige gleichzeitige mit kurzen Pausen begrenzt, aber Surveyor liest keine <code>robots.txt</code>. Nutze die Stopp-Taste, wenn eine Seite langsamer wird.",
+    "ethics": "<strong>Datenschutz und Etikette.</strong> Einen Link zu prüfen heißt, dass dein Browser eine Anfrage an ihn sendet — auch an externe Seiten, die deine IP-Adresse und die üblichen Browser-Header sehen (der Referer wird unterdrückt). Prüfe nur Seiten, die dir gehören oder die du testen darfst. Die Prüfungen sind auf wenige gleichzeitige mit kurzen Pausen begrenzt, aber Surveyor liest keine <code>robots.txt</code>. Nutze die Stopp-Taste, wenn eine Seite langsamer wird. Standardmäßig werden keine Cookies gesendet, und Aktionslinks (Abmelden, Löschen) werden nicht aufgerufen. Mit aktivierter Sitzung laufen Anfragen unter deinem Konto.",
     "cors": "<strong>Warum zwei Modi?</strong> Das Lesen des tatsächlichen Inhalts einer Seite über Domänengrenzen hinweg blockiert der Browser (CORS), sofern die Seite es nicht ausdrücklich erlaubt — dieselbe Einschränkung, die jeder Browser für das JavaScript jeder Seite durchsetzt. „Live-URL prüfen“ funktioniert, wenn die Seite dir gehört (am besten: diese Datei von derselben Origin ausliefern) oder Cross-Origin-Lesezugriffe erlaubt; andernfalls nutze „Seiten-HTML einfügen“ — kopiere den Quelltext der Seite (Quelltext anzeigen), und die Links werden daraus gelesen, statt abgerufen zu werden. In beiden Fällen wird anschließend jeder gefundene Link von deinem Browser angefragt, um ihn zu prüfen.",
     "pagesWalked": "Seiten durchlaufen",
     "routesChartedLine": "Routen kartiert",
@@ -10046,6 +10059,8 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "orphNote": "{n} Sitemap-URLs gelesen. Mögliche verwaiste Seiten stehen dort, werden aber von keiner gelesenen Seite verlinkt.",
     "orphLimited": "Der Durchlauf stoppte am Seiten- oder Tiefenlimit; manche könnten von ungelesenen Seiten verlinkt sein.",
     "sitemapOpt": "sitemap.xml lesen (eine zusätzliche Anfrage an dieselbe Seite), um verwaiste Seiten zu finden",
+    "useSession": "Meine Browsersitzung verwenden (sendet Cookies: Seiten werden mit deinem Konto gelesen)",
+    "rAction": "übersprungen: Aktionslink",
     "hrefH": "hreflang-Prüfung",
     "hrefNone": "Keine hreflang-Angaben auf den gelesenen Seiten.",
     "hrefOk": "Keine hreflang-Probleme auf {n} annotierten Seiten.",
@@ -10105,7 +10120,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "pasteAria": "Beillesztett HTML ellenőrzésre",
     "checkPasteBtn": "Linkek ellenőrzése",
     "checking": "Ellenőrzés…",
-    "ethics": "<strong>Adatvédelem és illem.</strong> Egy link ellenőrzése azt jelenti, hogy a böngésződ kérést küld neki — a külső oldalaknak is, amelyek látják az IP-címedet és a szokásos böngészőfejléceket (a Referer elnyomva). Csak olyan oldalakat vizsgálj, amelyek a tieid, vagy amelyek tesztelésére engedélyed van. Az ellenőrzések egyszerre csak néhányra korlátozódnak, rövid szünetekkel, de a Surveyor nem olvassa a <code>robots.txt</code> fájlt. Használd a Leállítás gombot, ha egy oldal lelassul.",
+    "ethics": "<strong>Adatvédelem és illem.</strong> Egy link ellenőrzése azt jelenti, hogy a böngésződ kérést küld neki — a külső oldalaknak is, amelyek látják az IP-címedet és a szokásos böngészőfejléceket (a Referer elnyomva). Csak olyan oldalakat vizsgálj, amelyek a tieid, vagy amelyek tesztelésére engedélyed van. Az ellenőrzések egyszerre csak néhányra korlátozódnak, rövid szünetekkel, de a Surveyor nem olvassa a <code>robots.txt</code> fájlt. Használd a Leállítás gombot, ha egy oldal lelassul. Alapértelmezés szerint nem küldünk sütiket, és a műveletnek látszó linkeket (kijelentkezés, törlés) nem kérjük le. Bekapcsolt munkamenettel a kérések a fiókoddal futnak.",
     "cors": "<strong>Miért két mód?</strong> Egy oldal tényleges tartalmának tartományok közötti olvasását a böngésző blokkolja (CORS), hacsak az adott oldal kifejezetten nem engedi — ugyanazt a korlátozást érvényesíti minden böngésző bármely oldal JavaScriptjére. Az „Élő URL vizsgálata” akkor működik, ha az oldal a tied (a legjobb: ugyanarról az eredetről szolgáld ki ezt a fájlt), vagy engedélyezi az eredetek közötti olvasást; különben használd az „Oldal HTML-jének beillesztése” módot — másold ki az oldal forrását (Forrás megtekintése), és a linkeket abból olvassa ki, nem pedig letölti. Mindkét esetben minden megtalált linket ezután a böngésződ kér le az ellenőrzéshez.",
     "pagesWalked": "bejárt oldal",
     "routesChartedLine": "feltérképezett útvonal",
@@ -10235,6 +10250,8 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     "orphNote": "{n} sitemap-URL beolvasva. Az árva jelöltek ott szerepelnek, de beolvasott oldal nem hivatkozik rájuk.",
     "orphLimited": "A bejárás elérte az oldal- vagy mélységkorlátot, ezért némelyikre hivatkozhat nem olvasott oldal.",
     "sitemapOpt": "sitemap.xml olvasása (egy plusz kérés ugyanarra a webhelyre) az árva oldalak kereséséhez",
+    "useSession": "A böngészőm munkamenetének használata (sütiket küld: az oldalak a bejelentkezett fiókoddal olvasódnak)",
+    "rAction": "kihagyva: műveleti link",
     "hrefH": "hreflang-ellenőrzés",
     "hrefNone": "Nincs hreflang-jelölés a beolvasott oldalakon.",
     "hrefOk": "Nincs hreflang-hiba {n} jelölt oldalon.",
@@ -10294,7 +10311,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
   }
   // translate the stored (English) reason text for display; stored values and exports stay in English
   var REASON_KEYS = {
-    'empty': 'rEmpty', 'non-http': 'rNonHttp', 'unparseable': 'rUnparseable', 'same-page-anchor': 'rSameAnchor',
+    'action-link': 'rAction', 'empty': 'rEmpty', 'non-http': 'rNonHttp', 'unparseable': 'rUnparseable', 'same-page-anchor': 'rSameAnchor',
     'route limit reached': 'rRouteLimit', 'stopped': 'rStopped', 'fetch unavailable': 'rNoFetch', 'timed out': 'rTimedOut',
     'unreachable': 'rUnreachable', 'cross-origin, unverifiable': 'rCrossUnver',
     'status unreadable: Surveyor is opened from file:// (see note above)': 'rFileUnread',
@@ -10411,6 +10428,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
         if (r.origin === p.origin && r.pathname === p.pathname && r.search === p.search) return 'same-page-anchor';
       } catch(e) {}
     }
+    if (isActionUrl(r)) return 'action-link';
     return null;
   }
 
@@ -10607,14 +10625,21 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
   // that origin (or the site sends CORS headers), so it can report an actual status code.
   // If the browser blocks the read (TypeError), fall back to a no-cors probe: that tells
   // "unreachable" (washed out) apart from "answered, but status hidden" (uncertain).
+  // cookies are not sent unless the user ticks the box
+  function cred(){ var c = document.getElementById('useSessionInput'); return c && c.checked ? 'same-origin' : 'omit'; }
+  // addresses that look like actions (logout, delete...) are never requested
+  function isActionUrl(u){
+    return /(^|\/)(log-?out|sign-?out|log-?off)(\.[a-z]+)?\/?$/i.test(u.pathname) ||
+      /[?&](action|do)=(trash|delete|logout|remove|untrash|spam|deactivate)(&|$)/i.test(u.search) || /[?&](_wpnonce=|logout(=|&|$))/i.test(u.search);
+  }
   function checkInternal(url){
     if (typeof fetch !== 'function') return Promise.resolve({ status: 'uncertain', code: null, reason: 'fetch unavailable' });
     var GET_RETRY = { 400: 1, 403: 1, 405: 1, 501: 1 };  // servers that mishandle HEAD but serve GET
-    return fetchT(url, { method: 'HEAD', redirect: 'follow', cache: 'no-store' }, INTERNAL_TIMEOUT_MS)
+    return fetchT(url, { method: 'HEAD', redirect: 'follow', cache: 'no-store', credentials: cred() }, INTERNAL_TIMEOUT_MS)
       .then(function(res){
         if (GET_RETRY[res.status]) {
           // retry with GET before concluding anything, so a route isn't marked washed out on a method quirk
-          return fetchT(url, { method: 'GET', redirect: 'follow', cache: 'no-store' }, INTERNAL_TIMEOUT_MS)
+          return fetchT(url, { method: 'GET', redirect: 'follow', cache: 'no-store', credentials: cred() }, INTERNAL_TIMEOUT_MS)
             .then(function(r2){ cancelBody(r2); return r2; });
         }
         return res;
@@ -10716,7 +10741,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
       attempts++;
       if (onProgress) onProgress(pagesVisited, state.results.length, item.url, attempts);
 
-      return fetchT(item.url, { method: 'GET', redirect: 'follow', cache: 'no-store' }, PAGE_TIMEOUT_MS, true)
+      return fetchT(item.url, { method: 'GET', redirect: 'follow', cache: 'no-store', credentials: cred() }, PAGE_TIMEOUT_MS, true)
         .then(function(r){
           var res = r.res;
           if (!res.ok) {
@@ -11236,7 +11261,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
     }
     function locs(d, sel){ return $$(sel, d).map(function(n){ return (n.textContent || '').trim(); }).filter(Boolean); }
     function grab(url){
-      return fetchT(url, { method: 'GET', redirect: 'follow', cache: 'no-store' }, PAGE_TIMEOUT_MS, true).then(function(r){
+      return fetchT(url, { method: 'GET', redirect: 'follow', cache: 'no-store', credentials: cred() }, PAGE_TIMEOUT_MS, true).then(function(r){
         if (!r.res.ok || r.text == null) throw new Error('http');
         return parseXml(r.text);
       });
